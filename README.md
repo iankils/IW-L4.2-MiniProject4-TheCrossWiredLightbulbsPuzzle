@@ -11,9 +11,10 @@ The goal is simple, turn on all the lights! That would be simple if every switch
 | 100 | Spicy | Randomize & Background |
 
 ## Directions 
-Utilize the Starter Code. There are 9 lights as numbered in the image below. The steps below will guide you to connect switch 1 with light 3 and light 8. Then, follow the same pattern to connect the other switches as indicated below.
+Utilize the Starter Code. There are 9 lights as numbered in the image below. The steps below will guide you to connect `switch 1` with `light 3` and `light 8`. Then, follow the same pattern to connect the other switches as indicated below.
 
-![](https://cs4all-icm.gitbook.io/~gitbook/image?url=https%3A%2F%2F3685774472-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FWgNvMda8cFdass064j0n%252Fuploads%252Fgit-blob-5420b2074620f081cc822d06806dfa6df1908f1c%252Fgrid.png%3Falt%3Dmedia&width=768&dpr=1&quality=100&sign=6bb8ba0f&sv=1)
+![Numbered layout of lights](https://cs4all-icm.gitbook.io/js-the-interactive-web/~gitbook/image?url=https%3A%2F%2F3685774472-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FWgNvMda8cFdass064j0n%252Fuploads%252Fgit-blob-5420b2074620f081cc822d06806dfa6df1908f1c%252Fgrid.png%3Falt%3Dmedia&width=768&dpr=1&quality=100&sign=e9a1b579e62de40c93662b56eba86104&sv=3)
+Numbered layout of lights
 
 1. Let's connect the first switch. This can be broken down into 3 steps:
   - use `querySelector()` to get the element of the 1st switch with an `id="switch1"`,
